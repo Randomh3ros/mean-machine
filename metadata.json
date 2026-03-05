@@ -1,0 +1,5 @@
+{
+  "name": "Mean Machine",
+  "description": "The ultimate AI playbook for meme generation, video analysis, and conversational intelligence powered by Gemini.",
+  "requestFramePermissions": ["microphone", "geolocation"]
+}
